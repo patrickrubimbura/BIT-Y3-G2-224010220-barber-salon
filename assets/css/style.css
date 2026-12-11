@@ -1,0 +1,124 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, Arial, sans-serif; margin: 0; background: #fafafa; color: #222; }
+.site-header { background: #111; color: #fff; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+.site-header nav a { color: #fff; margin: 0 .6rem; text-decoration: none; }
+.site-header nav a:hover { text-decoration: underline; }
+.container { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+.hero { background: linear-gradient(135deg,#111,#444); color:#fff; padding:3rem 2rem; border-radius:10px; text-align:center; }
+.btn, .btn-sm, .btn-danger { display:inline-block; padding:.6rem 1.2rem; background:#e63946; color:#fff; border:none; border-radius:6px; cursor:pointer; text-decoration:none; }
+.btn-sm { padding:.3rem .8rem; font-size:.85rem; }
+.btn-danger { background:#b00020; }
+.form { display:flex; flex-direction:column; gap:1rem; max-width:480px; }
+.form label { display:flex; flex-direction:column; font-weight:600; }
+.form input, .form select { padding:.5rem; border:1px solid #ccc; border-radius:5px; font-size:1rem; }
+.form .error { color:#e63946; font-size:.85rem; }
+.invalid { border-color:#e63946 !important; }
+.data-table { width:100%; border-collapse:collapse; margin-top:1rem; }
+.data-table th, .data-table td { padding:.6rem; border-bottom:1px solid #ddd; text-align:left; }
+.data-table th { background:#111; color:#fff; }
+.flash { padding:.8rem 1rem; border-radius:6px; margin-bottom:1rem; }
+.flash-success { background:#d4edda; color:#155724; }
+.flash-error { background:#f8d7da; color:#721c24; }
+.badge { padding:.2rem .6rem; border-radius:12px; font-size:.8rem; text-transform:capitalize; }
+.badge-pending { background:#ffeeba; } .badge-confirmed { background:#bee5eb; }
+.badge-completed { background:#c3e6cb; } .badge-cancelled { background:#f5c6cb; }
+.dashboard-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1rem; margin:1.5rem 0; }
+.card { background:#fff; border:1px solid #eee; border-radius:8px; padding:1.5rem; text-align:center; }
+.staff-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+        .admin-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background-color: var(--primary);
+            color: white;
+            font-weight: bold;
+        }
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+        .btn-back {
+            display: inline-block;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn-back:hover {
+            color: var(--accent);
+        }
+
+          /* Some extra CSS just for the admin table */
+    body { background-color: #ecf0f1; font-family: sans-serif; margin: 0; }
+    
+    .admin-container {
+        max-width: 900px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+    }
+    
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    
+    th, td {
+        padding: 1.2rem 1rem;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+    
+    /* FORCE the dark header */
+    th {
+        background-color: #2c3e50 !important;
+        color: white !important;
+        font-weight: bold;
+    }
+    
+    tr:hover {
+        background-color: #f9f9f9;
+    }
+    
+    .btn-back {
+        display: inline-block;
+        margin-bottom: 1rem;
+        color: #2c3e50;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    
+    .btn-back:hover {
+        color: #e67e22;
+    }
+    
+.page-header {
+    display: flex;
+    justify-content: space-between; /* Pushes items to opposite sides */
+    align-items: center;            /* Aligns them vertically */
+    margin-bottom: 2rem;
+}
+
+.page-header h2 {
+    margin: 0; 
+    color: #2c3e50;
+}
+
